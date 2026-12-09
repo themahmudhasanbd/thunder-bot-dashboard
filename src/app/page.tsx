@@ -54,25 +54,23 @@ function Hero() {
             and takes cash-on-delivery orders while you sleep.
           </p>
           <div className="mt-[30px] flex flex-wrap gap-[10px]">
-            <Link href="/login" className={btnPrimary}>
-              Start free
+            <a
+              href="https://github.com/themahmudhasanbd/thunder-bot"
+              target="_blank"
+              rel="noreferrer"
+              className={btnPrimary}
+            >
+              Get the code
               <ArrowRight className="h-[15px] w-[15px]" aria-hidden />
-            </Link>
+            </a>
             <Link href="/docs/getting-started" className={btnSecondary}>
               Read the docs
             </Link>
           </div>
           <p className="mt-[20px] text-[13px] leading-[20px] text-[rgba(21,21,21,0.68)]">
-            Thunder Bot is now{" "}
-            <span className="font-medium text-[#151515]">free &amp; open source</span> —{" "}
-            <a
-              href="https://github.com/themahmudhasanbd/thunder-bot"
-              target="_blank"
-              rel="noreferrer"
-              className="font-medium text-[#151515] underline decoration-[rgba(21,21,21,0.35)] underline-offset-4 hover:decoration-[#151515]"
-            >
-              get the code on GitHub
-            </a>
+            No hosted service, no sign-up —{" "}
+            <span className="font-medium text-[#151515]">you run it yourself</span>, free under
+            the MIT license.
           </p>
           <dl className={`mt-[40px] grid max-w-[460px] grid-cols-3 gap-[20px] border-t ${hairline} pt-[25px]`}>
             {[
@@ -413,13 +411,13 @@ function Features() {
 const steps = [
   {
     n: "01",
-    title: "Connect your Facebook Page",
-    body: "Link the Page in minutes. Thunder Bot starts listening to Messenger right away — nothing to install.",
+    title: "Get the code",
+    body: "Clone the bot and the dashboard from GitHub — both are free and MIT-licensed.",
   },
   {
     n: "02",
-    title: "Add your catalog & train the AI",
-    body: "Import your products, set the bot's persona, and add FAQs. It learns your business, your tone, your prices.",
+    title: "Deploy it & connect your Page",
+    body: "Run it on your own server, link your Facebook Page, add your catalog, and set the bot's persona and FAQs.",
   },
   {
     n: "03",
@@ -436,7 +434,7 @@ function HowItWorks() {
           <p className={eyebrow}>How it works</p>
           <h2 className={h3}>Go live in minutes</h2>
           <p className={`mt-[15px] max-w-[620px] ${body}`}>
-            No code, no complicated setup. Three steps and your Page is selling.
+            Self-hosted, on your own server. Three steps and your Page is selling.
           </p>
         </Reveal>
         <div className="mt-[35px]">
@@ -694,16 +692,18 @@ function FinalCta() {
               Your customers are already on Messenger. Meet them there
             </h2>
             <p className="mx-auto mt-[15px] max-w-[440px] text-[15px] leading-[22px] text-[rgba(237,237,237,0.62)]">
-              Connect your Page today and let Thunder Bot handle the chats — you handle the growth.
+              Get the code, run it on your own server, and let Thunder Bot handle the chats — you handle the growth.
             </p>
             <div className="mt-[30px] flex flex-wrap items-center justify-center gap-[10px]">
-              <Link
-                href="/login"
+              <a
+                href="https://github.com/themahmudhasanbd/thunder-bot"
+                target="_blank"
+                rel="noreferrer"
                 className="font-ed-mono inline-flex items-center gap-2 rounded-[8px] bg-[#EDEDED] px-[20px] py-[10px] text-[13px] font-medium text-[#151515] transition-colors hover:bg-white"
               >
-                Start free
+                Get the code
                 <ArrowRight className="h-[15px] w-[15px]" aria-hidden />
-              </Link>
+              </a>
               <Link
                 href="/docs"
                 className="font-ed-mono inline-flex items-center rounded-[8px] border border-[rgba(237,237,237,0.35)] px-[20px] py-[10px] text-[13px] text-[#EDEDED] transition-colors hover:bg-[rgba(237,237,237,0.08)]"

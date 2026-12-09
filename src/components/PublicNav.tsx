@@ -67,19 +67,15 @@ export function PublicNavbar() {
             </Link>
           ))}
         </nav>
-        <div className="hidden items-center gap-[20px] md:flex">
-          <Link
-            href="/login"
-            className="font-ed-mono text-[13px] text-[rgba(21,21,21,0.68)] transition-colors hover:text-[#151515]"
-          >
-            Sign in
-          </Link>
-          <Link
-            href="/login"
+        <div className="hidden items-center md:flex">
+          <a
+            href="https://github.com/themahmudhasanbd/thunder-bot"
+            target="_blank"
+            rel="noreferrer"
             className="font-ed-mono rounded-[8px] bg-[#151515] px-[16px] py-[10px] text-[13px] text-[#EDEDED] transition-colors hover:bg-[rgba(21,21,21,0.85)]"
           >
-            Get started
-          </Link>
+            Get the code
+          </a>
         </div>
         <button
           type="button"
@@ -108,21 +104,15 @@ export function PublicNavbar() {
               {l.label}
             </Link>
           ))}
-          <div className="mt-[15px] flex gap-[10px] pb-[5px]">
-            <Link
-              href="/login"
-              onClick={() => setOpen(false)}
-              className="font-ed-mono flex-1 rounded-[8px] border border-[rgba(21,21,21,0.3)] px-[16px] py-[10px] text-center text-[13px] text-[#151515]"
+          <div className="mt-[15px] pb-[5px]">
+            <a
+              href="https://github.com/themahmudhasanbd/thunder-bot"
+              target="_blank"
+              rel="noreferrer"
+              className="font-ed-mono block rounded-[8px] bg-[#151515] px-[16px] py-[10px] text-center text-[13px] text-[#EDEDED]"
             >
-              Sign in
-            </Link>
-            <Link
-              href="/login"
-              onClick={() => setOpen(false)}
-              className="font-ed-mono flex-1 rounded-[8px] bg-[#151515] px-[16px] py-[10px] text-center text-[13px] text-[#EDEDED]"
-            >
-              Get started
-            </Link>
+              Get the code
+            </a>
           </div>
         </nav>
       </div>
@@ -146,8 +136,8 @@ const footerCols: { title: string; links: { href: string; label: string }[] }[] 
     title: "Company",
     links: [
       { href: "/", label: "Home" },
-      { href: "/login", label: "Sign in" },
-      { href: "/login", label: "Get started" },
+      { href: "https://github.com/themahmudhasanbd/thunder-bot", label: "GitHub" },
+      { href: "https://thundernexus.com", label: "Thunder Nexus" },
     ],
   },
   {
