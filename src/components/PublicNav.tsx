@@ -8,7 +8,7 @@ import { cn } from "@/lib/cn";
 
 const navLinks = [
   { href: "/docs", label: "Docs" },
-  { href: "/docs/billing-payments", label: "Pricing" },
+  { href: "https://github.com/themahmudhasanbd/thunder-bot", label: "GitHub" },
   { href: "/terms", label: "Terms" },
 ];
 
@@ -98,7 +98,7 @@ const footerCols: { title: string; links: { href: string; label: string }[] }[] 
       { href: "/docs/getting-started", label: "Getting started" },
       { href: "/docs/ai-chat", label: "AI chat assistant" },
       { href: "/docs/mcp", label: "MCP (AI access)" },
-      { href: "/docs/billing-payments", label: "Pricing & billing" },
+      { href: "https://github.com/themahmudhasanbd/thunder-bot", label: "Open source on GitHub" },
       { href: "/docs/faq", label: "FAQ" },
     ],
   },

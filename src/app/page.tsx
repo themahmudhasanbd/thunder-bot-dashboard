@@ -61,6 +61,12 @@ function Hero() {
               <ChevronRight className="h-4 w-4" aria-hidden />
             </Link>
           </div>
+          <p className="anim-rise-3 mt-5 text-sm text-slate-500">
+            Thunder Bot is now <span className="font-semibold text-slate-700">free &amp; open source</span> —{" "}
+            <a href="https://github.com/themahmudhasanbd/thunder-bot" target="_blank" rel="noreferrer" className="font-medium text-brand-700 hover:underline">
+              get the code on GitHub
+            </a>
+          </p>
           <dl className="anim-rise-3 mt-10 grid grid-cols-3 gap-6 border-t border-slate-200/80 pt-6">
             {[
               ["24/7", "Always replying"],
@@ -91,7 +97,7 @@ const tickerItems = [
   "Human handoff",
   "Product catalog",
   "Broadcasts",
-  "No credit card",
+  "Open source",
   "24/7 AI replies",
   "Fashion & apparel",
   "Electronics",
@@ -123,7 +129,7 @@ const payBadges = [
   { label: "COD", cls: "text-emerald-700 ring-emerald-200 bg-emerald-50" },
 ];
 
-const frictionKillers = ["No credit card required", "Free plan forever", "বাংলা support"];
+const frictionKillers = ["Free & open source", "Self-host on your own server", "বাংলা support"];
 
 function TrustStrip() {
   return (
@@ -439,9 +445,9 @@ function HowItWorks() {
 /* ------------------------------------------------------------------ */
 
 const stats = [
-  { v: <span>৳0</span>, l: "to start — no credit card needed" },
-  { v: <Counter to={10000} />, l: "messages / month on the Pro plan" },
-  { v: <Counter to={1000} />, l: "products on the Pro plan" },
+  { v: <span>100%</span>, l: "free & open source" },
+  { v: <Counter to={10000} />, l: "messages a month on autopilot" },
+  { v: <Counter to={1000} />, l: "products in a single catalog" },
   { v: <span>24/7</span>, l: "AI replies, day and night" },
 ];
 
@@ -469,102 +475,41 @@ function StatBand() {
 
 /* ------------------------------------------------------------------ */
 
-const tiers = [
-  {
-    name: "Free",
-    price: "৳0",
-    period: "forever",
-    tagline: "Try the bot on your Page.",
-    features: ["100 messages / month", "30 conversations / month", "20 products", "1 Facebook Page"],
-    cta: "Start free",
-    highlighted: false,
-  },
-  {
-    name: "Basic",
-    price: "৳499",
-    period: "/ month",
-    tagline: "For growing stores.",
-    features: ["2,000 messages / month", "500 conversations / month", "200 products", "3 Facebook Pages", "Human handoff queue"],
-    cta: "Choose Basic",
-    highlighted: true,
-  },
-  {
-    name: "Pro",
-    price: "৳1,499",
-    period: "/ month",
-    tagline: "For high-volume sellers.",
-    features: ["10,000 messages / month", "2,000 conversations / month", "1,000 products", "10 Facebook Pages", "Priority support"],
-    cta: "Choose Pro",
-    highlighted: false,
-  },
-];
-
-function Pricing() {
+function OpenSource() {
   return (
-    <section id="pricing" className="bg-white">
+    <section id="open-source" className="bg-white">
       <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:py-24">
-        <Reveal className="mx-auto max-w-xl text-center">
-          <p className="text-sm font-semibold uppercase tracking-wider text-brand-700">Pricing</p>
+        <Reveal className="mx-auto max-w-2xl text-center">
+          <p className="text-sm font-semibold uppercase tracking-wider text-brand-700">Open source</p>
           <h2 className="mt-2 text-3xl font-bold tracking-tight text-slate-900">
-            Simple plans that grow with you
+            Free forever — because it&apos;s open source
           </h2>
           <p className="mt-3 text-slate-600">
-            Start free. Upgrade when Messenger starts paying for itself.
+            Thunder Bot is now fully open source under the MIT license. No plans, no
+            subscriptions, no usage caps — self-host it on your own server and it&apos;s yours.
           </p>
         </Reveal>
-        <div className="mt-10 grid items-stretch gap-4 md:grid-cols-3">
-          {tiers.map((t, i) => (
-            <Reveal key={t.name} delay={i * 100} className="h-full">
-              <div
-                className={
-                  t.highlighted
-                    ? "shimmer-border relative flex h-full flex-col rounded-2xl bg-white p-7 shadow-xl shadow-brand-900/10 md:-my-3 md:py-10"
-                    : "flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-7 transition-shadow hover:shadow-lg"
-                }
-              >
-                {t.highlighted && (
-                  <span className="absolute -top-3.5 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-brand-700 px-3.5 py-1 text-xs font-semibold text-white shadow-md">
-                    Most popular
-                  </span>
-                )}
-                <h3 className="text-lg font-bold text-slate-900">{t.name}</h3>
-                <p className="mt-1 text-sm text-slate-500">{t.tagline}</p>
-                <p className="mt-4">
-                  <span className="text-4xl font-bold tracking-tight text-slate-900">{t.price}</span>
-                  <span className="ml-1 text-sm text-slate-500">{t.period}</span>
-                </p>
-                <ul className="mt-6 flex-1 space-y-3">
-                  {t.features.map((f) => (
-                    <li key={f} className="flex items-start gap-2.5 text-sm text-slate-700">
-                      <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-brand-50 ring-1 ring-inset ring-brand-100">
-                        <Check className="h-3 w-3 text-brand-700" strokeWidth={3} aria-hidden />
-                      </span>
-                      {f}
-                    </li>
-                  ))}
-                </ul>
-                <Link
-                  href="/login"
-                  className={
-                    t.highlighted
-                      ? "btn-lift mt-8 block rounded-xl bg-brand-700 px-4 py-3 text-center text-sm font-semibold text-white shadow-lg shadow-brand-700/25 hover:bg-brand-800"
-                      : "btn-lift mt-8 block rounded-xl bg-white px-4 py-3 text-center text-sm font-semibold text-brand-700 ring-1 ring-inset ring-slate-300 hover:bg-slate-50"
-                  }
-                >
-                  {t.cta}
-                </Link>
-              </div>
-            </Reveal>
-          ))}
-        </div>
         <Reveal delay={120}>
-          <p className="mx-auto mt-8 max-w-2xl text-center text-sm text-slate-500">
-            Pay online with bKash, Nagad, Rocket, or card — or manually via bKash with an
-            &ldquo;I&apos;ve paid&rdquo; claim. Every payment gets an invoice and a receipt.{" "}
-            <Link href="/docs/billing-payments" className="font-medium text-brand-700 hover:underline">
-              Billing details
-            </Link>
-          </p>
+          <div className="mx-auto mt-10 flex max-w-2xl flex-wrap items-center justify-center gap-3">
+            <a
+              href="https://github.com/themahmudhasanbd/thunder-bot"
+              target="_blank"
+              rel="noreferrer"
+              className="btn-lift inline-flex items-center gap-2 rounded-xl bg-brand-700 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-brand-700/25 hover:bg-brand-800"
+            >
+              Bot source (Laravel)
+              <ArrowRight className="h-4 w-4" aria-hidden />
+            </a>
+            <a
+              href="https://github.com/themahmudhasanbd/thunder-bot-dashboard"
+              target="_blank"
+              rel="noreferrer"
+              className="btn-lift inline-flex items-center gap-2 rounded-xl bg-white px-6 py-3 text-sm font-semibold text-slate-700 ring-1 ring-inset ring-slate-300 hover:bg-slate-50"
+            >
+              Dashboard source (Next.js)
+              <ArrowRight className="h-4 w-4" aria-hidden />
+            </a>
+          </div>
         </Reveal>
       </div>
     </section>
@@ -642,12 +587,12 @@ const faqTeaser = [
     a: "Yes — Thunder Bot uses Meta's official Messenger APIs, never asks for your Facebook password, and every automation is throttled and logged. See the safety notes above.",
   },
   {
-    q: "What happens when I hit my plan limits?",
-    a: "You get a warning at 80% usage. At 100%, AI replies pause until you upgrade or the next billing cycle.",
+    q: "Is Thunder Bot really free?",
+    a: "Yes — Thunder Bot is free and open source under the MIT license. There are no plans, subscriptions, or usage caps. Self-host it on your own server and use it as much as you like.",
   },
   {
-    q: "Can I cancel anytime?",
-    a: "Yes — immediately, or at the end of your billing period with full access until then.",
+    q: "Where can I get the source code?",
+    a: "On GitHub — both the bot (Laravel) and this dashboard (Next.js) are public. See the open-source section above for the links.",
   },
 ];
 
@@ -746,7 +691,7 @@ export default function LandingPage() {
         <Features />
         <HowItWorks />
         <StatBand />
-        <Pricing />
+        <OpenSource />
         <SafeForPage />
         <FaqTeaser />
         <FinalCta />
