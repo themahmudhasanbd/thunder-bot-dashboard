@@ -347,3 +347,23 @@ body {
   .reveal { opacity: 1; transform: none; transition: none; }
   .btn-lift:hover, .feature-card:hover { transform: none; }
 }
+
+/* ---- Editorial landing foundation (Thunder Bot public pages, 2026-12-10) ---- */
+.font-ed {
+  font-family: var(--font-geist), var(--font-bangla), ui-sans-serif, system-ui, sans-serif;
+}
+.font-ed-mono {
+  font-family: var(--font-geist-mono), var(--font-bangla), ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+.ed {
+  background-color: #ededed;
+  color: #151515;
+}
+.ed ::selection {
+  background: #151515;
+  color: #ededed;
+}
+.ed :focus-visible {
+  outline: 2px solid #151515;
+  outline-offset: 2px;
+}
